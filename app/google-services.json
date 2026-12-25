@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "884485068094",
+    "project_id": "reminder-2923",
+    "storage_bucket": "reminder-2923.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884485068094:android:6064385d10b74f8312086f",
+        "android_client_info": {
+          "package_name": "com.example.annussreminders"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "884485068094-6dcemek9ssg3ipe524ej64m5ublgt8uj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.annussreminders",
+            "certificate_hash": "6be3d08d2f1736c19f8f69fb34ab4938ed9177d7"
+          }
+        },
+        {
+          "client_id": "884485068094-s00edl5a5ftuh7jfmuepu972mkun65ci.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeivdhvIN5EYOUqFyP92enJox3fWV8Hgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "884485068094-s00edl5a5ftuh7jfmuepu972mkun65ci.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
